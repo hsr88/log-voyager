@@ -38,6 +38,9 @@ function readUseCases() {
 
 const useCases = readUseCases();
 const articles = [
+  ["how-to-read-an-apache-access-log","How to read an Apache access log","Decode a combined Apache access log line field by field, distinguish a missing asset from a broken page and know when to check the error log.","2026-11-26","2026-11-26"],
+  ["analyze-nginx-access-logs-without-uploading","How to analyze Nginx access logs without uploading them","Find 502 responses in a local Nginx access log, compare them with successful requests and check what the file can tell you about timing.","2026-11-03","2026-11-03"],
+  ["log-file-viewer-vs-log-analyzer","Log file viewer vs log analyzer: which one do you actually need?","Follow one failed checkout with a log file reader, then see when repeat errors and questions about failure rates call for a log analyzer.","2026-10-12","2026-10-12"],
   ['how-to-analyze-log-files-online', 'How to Analyze Log Files Online: Complete Guide for Developers', 'Learn a private, browser-based workflow for searching, filtering and reducing log files.', '2026-01-15', '2026-03-28'],
   ['best-free-log-file-analyzers', 'Best Free Log File Analyzers & Viewers (2026 Edition)', 'Compare free log viewers by privacy model, large-file workflow and practical investigation features.', '2026-02-08', '2026-03-25'],
   ['online-log-reader-guide', 'Online Log Reader & Viewer: Complete Guide (2026)', 'Understand local-first and cloud log readers, with a practical workflow for browser analysis.', '2026-01-28', '2026-03-20'],

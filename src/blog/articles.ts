@@ -13,6 +13,18 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  { id: "5", slug: "log-file-viewer-vs-log-analyzer", title: "Log file viewer vs log analyzer: which one do you actually need?",
+    description: "Follow one failed checkout with a log file reader, then see when repeat errors and questions about failure rates call for a log analyzer.", content: newGuide0,
+    publishedAt: "2026-10-12", updatedAt: "2026-10-12", readingTime: "2 min",
+    imageUrl: "https://www.logvoyager.cc/og_image.png", keywords: ["log file viewer","log file reader","log analyzer"], author: "Log Voyager Team" },
+  { id: "6", slug: "analyze-nginx-access-logs-without-uploading", title: "How to analyze Nginx access logs without uploading them",
+    description: "Find 502 responses in a local Nginx access log, compare them with successful requests and check what the file can tell you about timing.", content: newGuide1,
+    publishedAt: "2026-11-03", updatedAt: "2026-11-03", readingTime: "2 min",
+    imageUrl: "https://www.logvoyager.cc/og_image.png", keywords: ["nginx access log","nginx log analyzer","502 errors"], author: "Log Voyager Team" },
+  { id: "7", slug: "how-to-read-an-apache-access-log", title: "How to read an Apache access log",
+    description: "Decode a combined Apache access log line field by field, distinguish a missing asset from a broken page and know when to check the error log.", content: newGuide2,
+    publishedAt: "2026-11-26", updatedAt: "2026-11-26", readingTime: "2 min",
+    imageUrl: "https://www.logvoyager.cc/og_image.png", keywords: ["apache access log","apache log viewer","combined log format"], author: "Log Voyager Team" },
   {
     id: "1",
     slug: "how-to-analyze-log-files-online",
@@ -96,3 +108,6 @@ import howToAnalyze from './articles/how-to-analyze-log-files-online.md?raw';
 import bestAnalyzers from './articles/best-free-log-file-analyzers.md?raw';
 import onlineReader from './articles/online-log-reader-guide.md?raw';
 import jsonViewer from './articles/json-log-viewer-guide.md?raw';
+import newGuide0 from './articles/log-file-viewer-vs-log-analyzer.md?raw';
+import newGuide1 from './articles/analyze-nginx-access-logs-without-uploading.md?raw';
+import newGuide2 from './articles/how-to-read-an-apache-access-log.md?raw';

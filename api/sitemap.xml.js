@@ -65,6 +65,9 @@ export default function handler(req, res) {
   <url><loc>https://www.logvoyager.cc/apache-log-viewer</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.logvoyager.cc/docker-log-viewer</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.logvoyager.cc/syslog-viewer</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.logvoyager.cc/blog/log-file-viewer-vs-log-analyzer</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://www.logvoyager.cc/blog/analyze-nginx-access-logs-without-uploading</loc><lastmod>2026-11-03</lastmod></url>
+  <url><loc>https://www.logvoyager.cc/blog/how-to-read-an-apache-access-log</loc><lastmod>2026-11-26</lastmod></url>
 </urlset>`;
 
   res.setHeader('Content-Type', 'application/xml; charset=utf-8');
