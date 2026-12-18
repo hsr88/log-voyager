@@ -1,0 +1,34 @@
+{
+  "faq": [
+    {
+      "question": "How do I open a .log file without installing software?",
+      "answer": "Choose Open a log file or drop a text-based .log file into the viewer. If you only have a few lines, use Paste log text instead."
+    },
+    {
+      "question": "Can I try the viewer without my own log?",
+      "answer": "Select Try sample log and search for req=731. Follow the checkout request from a gateway timeout to a successful retry."
+    },
+    {
+      "question": "How can I find repeated errors in a log file?",
+      "answer": "Open Errors to see similar messages grouped together. Check the request IDs before counting failures: several retries can belong to one request."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Open a log file",
+      "text": "Choose a file, paste log text or select Try sample log to follow a failed checkout."
+    },
+    {
+      "title": "Find the request",
+      "text": "Search for req=731 in the sample. Compare the timeout with the successful retry."
+    },
+    {
+      "title": "Check the timeline",
+      "text": "Clear the search and open Timeline to see when other requests failed. Use Errors to group similar messages."
+    },
+    {
+      "title": "Save the relevant lines",
+      "text": "Bookmark the entries you need and export a selection. Check for private details before sharing it."
+    }
+  ]
+}

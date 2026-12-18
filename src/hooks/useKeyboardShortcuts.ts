@@ -5,6 +5,7 @@ export const useKeyboardShortcuts = (shortcuts: KeyboardShortcut[]) => {
   const handleKeyDown = useCallback((event: KeyboardEvent) => {
     // Don't trigger shortcuts when typing in input/textarea
     const target = event.target as HTMLElement;
+    if (event.key === 'Enter' && target.closest('button, a[href], summary, select')) return;
     if (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable) {
       // Allow Escape even in inputs
       if (event.key !== 'Escape') return;

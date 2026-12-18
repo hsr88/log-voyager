@@ -8,7 +8,7 @@ This comprehensive guide explores everything you need to know about web-based lo
 
 ## What is an Online Log Reader?
 
-An **online log viewer** is a web application that runs in your browser and allows you to open, search, and analyze log files without downloading or installing software. These tools leverage modern browser capabilities to process files efficiently while maintaining security and privacy.
+An [online log viewer](https://www.logvoyager.cc/) lets you read a file in your browser. Try the sample log and search for `req=731` to see how a checkout recovered after a timeout.
 
 ### How Online Log Readers Work
 

@@ -1,3 +1,5 @@
+import guide from './homeGuide.json';
+import sample from './checkout-sample.txt?raw';
 import React, { useCallback, useState } from 'react';
 import {
   ArrowRight, BookOpen, Boxes, Braces, Clipboard, Coffee, FileJson, FileText,
@@ -17,6 +19,7 @@ interface HomeWorkbenchProps {
 }
 
 const faq = [
+  ...guide.faq,
   { question: 'Are log files uploaded to a server?', answer: 'No. File reading, searching, filtering and export happen in your browser. The selected file stays on your device.' },
   { question: 'Which file formats can I open?', answer: 'Log Voyager accepts text-based .log, .txt, .json and JSONL-style files, plus GZIP-compressed logs.' },
   { question: 'Why does it work with large logs?', answer: 'The viewer reads small slices around the current position instead of creating one complete in-memory document before showing the first line.' },
@@ -41,8 +44,8 @@ export const HomeWorkbench: React.FC<HomeWorkbenchProps> = ({ history, onOpenFil
         <section className="seo-container home-hero">
           <div className="home-hero__copy">
             <p className="seo-kicker">Local-first · Free · Open source</p>
-            <h1 className="seo-display">Free online log file analyzer &amp; viewer</h1>
-            <p className="home-hero__lede">Open, search and filter large log files directly in your browser. No upload, no account and no waiting for a server-side import.</p>
+            <h1 className="seo-display">Free Online Log Viewer &amp; Log File Analyzer</h1>
+            <p className="home-hero__lede">Open large log files in your browser without uploading them. Search for a request ID, group repeated errors and see when they happened.</p>
             <div className="home-hero__actions">
               <button className="seo-button seo-button--primary" onClick={onSelectFile}>
                 <FileText size={18} aria-hidden="true" /> Open a log file
@@ -74,7 +77,7 @@ export const HomeWorkbench: React.FC<HomeWorkbenchProps> = ({ history, onOpenFil
             <h2>Drop a log file here</h2>
             <p>.log · .txt · .json · .jsonl · .gz</p>
             <button className="seo-button seo-button--primary" onClick={onSelectFile}>Choose file</button>
-            <button className="home-paste-link" onClick={onPaste}>or paste from clipboard</button>
+            <button type="button" className="seo-button" onClick={() => onOpenFile(new File([sample], 'checkout-sample.log', { type: 'text/plain' }))}>Try sample log</button>
             <div className="home-dropzone__preview" aria-hidden="true">
               <span>09:42:12 INFO request accepted</span>
               <span className="is-warning">09:42:13 WARN upstream latency 1842ms</span>
@@ -199,13 +202,12 @@ export const HomeWorkbench: React.FC<HomeWorkbenchProps> = ({ history, onOpenFil
           <div className="seo-container home-workflow">
             <div>
               <p className="seo-kicker">Four steps</p>
-              <h2 className="seo-heading">Open. Narrow. Mark. Export.</h2>
+              <h2 className="seo-heading">How to view log files online</h2>
             </div>
             <ol>
-              <li><span>1.0</span><div><h3>Open locally</h3><p>Select a file or paste a short log. Nothing is sent to an analysis endpoint.</p></div></li>
-              <li><span>2.0</span><div><h3>Narrow the signal</h3><p>Search text or regex, match case and combine filters around the incident.</p></div></li>
-              <li><span>3.0</span><div><h3>Keep context</h3><p>Bookmark lines, use the minimap and compare different file positions in split view.</p></div></li>
-              <li><span>4.0</span><div><h3>Export evidence</h3><p>Save selected lines or the filtered view for a ticket, handoff or postmortem.</p></div></li>
+              {guide.steps.map((step, index) => (
+                <li key={step.title}><span>{index + 1}.0</span><div><h3>{step.title}</h3><p>{step.text}</p></div></li>
+              ))}
             </ol>
           </div>
         </section>

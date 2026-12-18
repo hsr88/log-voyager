@@ -4,7 +4,7 @@
 
 Analyzing log files is a critical skill for modern software development and operations. Whether you're troubleshooting production incidents, debugging application errors, or monitoring system performance, understanding how to effectively analyze log files can save hours of investigation time and prevent costly downtime.
 
-This guide covers a practical browser-based workflow for opening, narrowing and exporting log evidence, with an emphasis on keeping production data local.
+To follow along, open the [online log viewer](https://www.logvoyager.cc/) and choose Try sample log. Search for `gateway timeout`, then compare the request IDs before counting failed checkouts.
 
 ## Table of Contents
 1. [What is an Online Log File Analyzer?](#what-is-an-online-log-file-analyzer)

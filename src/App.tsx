@@ -1197,13 +1197,13 @@ function Router() {
     };
 
     if (route === 'app') {
-      document.title = 'Free Online Log File Analyzer & Viewer | Log Voyager';
-      updateMeta('meta[name="description"]', 'content', 'Open, search, filter and inspect log files locally in your browser. Free, private and open source - no account and no log upload.');
+      document.title = 'Online Log Viewer & Free Log File Analyzer | Log Voyager';
+      updateMeta('meta[name="description"]', 'content', 'Open and search large log files directly in your browser. Filter errors, inspect JSON logs and explore event timelines. Free, private and no upload required.');
       updateMeta('meta[name="robots"]', 'content', 'index, follow');
-      updateMeta('meta[property="og:title"]', 'content', 'Free Online Log File Analyzer & Viewer | Log Voyager');
-      updateMeta('meta[property="og:description"]', 'content', 'Open, search, filter and inspect log files locally in your browser. Free, private and open source.');
-      updateMeta('meta[property="twitter:title"]', 'content', 'Free Online Log File Analyzer & Viewer | Log Voyager');
-      updateMeta('meta[property="twitter:description"]', 'content', 'Open, search, filter and inspect log files locally in your browser. Free, private and open source.');
+      updateMeta('meta[property="og:title"]', 'content', 'Online Log Viewer & Free Log File Analyzer | Log Voyager');
+      updateMeta('meta[property="og:description"]', 'content', 'Open and search large log files directly in your browser. Filter errors, inspect JSON logs and explore event timelines. Free, private and no upload required.');
+      updateMeta('meta[property="twitter:title"]', 'content', 'Online Log Viewer & Free Log File Analyzer | Log Voyager');
+      updateMeta('meta[property="twitter:description"]', 'content', 'Open and search large log files directly in your browser. Filter errors, inspect JSON logs and explore event timelines. Free, private and no upload required.');
     } else if (route === '404') {
       document.title = 'Page Not Found | Log Voyager';
       updateMeta('meta[name="description"]', 'content', 'The page you are looking for does not exist. Return to Log Voyager - free online log file analyzer.');
