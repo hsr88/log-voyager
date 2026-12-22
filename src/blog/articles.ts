@@ -1,3 +1,6 @@
+import cloudWatchOtlp from './articles/cloudwatch-logs-otlp-opentelemetry-transform-processor-v1.md?raw';
+import parseServerLogs from './articles/how-to-parse-server-log-files-locally.md?raw';
+
 export interface BlogArticle {
   id: string;
   slug: string;
@@ -13,6 +16,32 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+  {
+    id: "8",
+    slug: "cloudwatch-logs-otlp-opentelemetry-transform-processor-v1",
+    title: "CloudWatch Logs adds OTLP delivery as OpenTelemetry Transform Processor reaches v1",
+    description: "When can CloudWatch send logs straight to an OTLP endpoint? Check what your Collector changes and how Transform Processor v1 handles errors.",
+    content: cloudWatchOtlp,
+    imageUrl: "https://www.logvoyager.cc/og_image.png",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readingTime: "2 min",
+    keywords: ["CloudWatch Logs","OTLP delivery","OpenTelemetry Transform Processor","log processing"],
+    author: "Log Voyager Team"
+  },
+  {
+    id: "9",
+    slug: "how-to-parse-server-log-files-locally",
+    title: "How to parse server log files locally",
+    description: "Parse a server access log locally with a short Python script. Count HTTP errors by path, spot skipped lines and verify the result without uploading your file.",
+    content: parseServerLogs,
+    imageUrl: "https://www.logvoyager.cc/og_image.png",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readingTime: "3 min",
+    keywords: ["server log analyzer","log file parser","access log","Python log parsing"],
+    author: "Log Voyager Team"
+  },
   { id: "5", slug: "log-file-viewer-vs-log-analyzer", title: "Log file viewer vs log analyzer: which one do you actually need?",
     description: "Follow one failed checkout with a log file reader, then see when repeat errors and questions about failure rates call for a log analyzer.", content: newGuide0,
     publishedAt: "2026-10-12", updatedAt: "2026-10-12", readingTime: "2 min",

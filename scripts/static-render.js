@@ -38,6 +38,8 @@ function readUseCases() {
 
 const useCases = readUseCases();
 const articles = [
+  ["cloudwatch-logs-otlp-opentelemetry-transform-processor-v1","CloudWatch Logs adds OTLP delivery as OpenTelemetry Transform Processor reaches v1","When can CloudWatch send logs straight to an OTLP endpoint? Check what your Collector changes and how Transform Processor v1 handles errors.","2026-12-22","2026-12-22"],
+  ["how-to-parse-server-log-files-locally","How to parse server log files locally","Parse a server access log locally with a short Python script. Count HTTP errors by path, spot skipped lines and verify the result without uploading your file.","2026-12-22","2026-12-22"],
   ["how-to-read-an-apache-access-log","How to read an Apache access log","Decode a combined Apache access log line field by field, distinguish a missing asset from a broken page and know when to check the error log.","2026-11-26","2026-11-26"],
   ["analyze-nginx-access-logs-without-uploading","How to analyze Nginx access logs without uploading them","Find 502 responses in a local Nginx access log, compare them with successful requests and check what the file can tell you about timing.","2026-11-03","2026-11-03"],
   ["log-file-viewer-vs-log-analyzer","Log file viewer vs log analyzer: which one do you actually need?","Follow one failed checkout with a log file reader, then see when repeat errors and questions about failure rates call for a log analyzer.","2026-10-12","2026-10-12"],

@@ -11,6 +11,8 @@ https://www.logvoyager.cc/nginx-log-analyzer
 https://www.logvoyager.cc/apache-log-viewer
 https://www.logvoyager.cc/docker-log-viewer
 https://www.logvoyager.cc/syslog-viewer
+https://www.logvoyager.cc/blog/cloudwatch-logs-otlp-opentelemetry-transform-processor-v1
+https://www.logvoyager.cc/blog/how-to-parse-server-log-files-locally
 https://www.logvoyager.cc/blog/log-file-viewer-vs-log-analyzer
 https://www.logvoyager.cc/blog/analyze-nginx-access-logs-without-uploading
 https://www.logvoyager.cc/blog/how-to-read-an-apache-access-log
